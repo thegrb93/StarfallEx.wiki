@@ -1,7 +1,7 @@
 # This is place for posting examples made by users
 
 ### Drawing mesh on hud/screen
-```
+```lua
 --@name Simple textured mesh
 --@author Sparky
 --@client 
@@ -70,8 +70,9 @@ http.get("https://dl.dropboxusercontent.com/u/72472980/renamon.obj",function(bod
     init()
 end)
 ```
+
 ### Drawing eyes on box(Retexturing Prop with starfall)
-```
+```lua
 --@name eyebox
 --@author thegrb93
 --@shared 
@@ -143,8 +144,8 @@ else
 end
 ```
 
-###Using multiple screens and global matrix + cam to achieve 3D skybox effect.
-```
+### Using multiple screens and global matrix + cam to achieve 3D skybox effect.
+```lua
 --@name 
 --@author 
 --@client
@@ -187,4 +188,4 @@ hook.add("render","",function()
 end)
 ```
 
-TODO:Screenshots and code commenting.
+TODO: Screenshots and code commenting.
