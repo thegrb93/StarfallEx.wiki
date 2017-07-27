@@ -1,3 +1,4 @@
+![](http://i.imgur.com/F7D2IXW.jpg)
 ```lua
 --@name Font Awesome Lib
 --@author Damianu
