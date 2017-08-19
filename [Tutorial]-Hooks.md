@@ -86,3 +86,8 @@ It's quite usefull, more on that in rendering tutorial.
 
 ### Are unique names colliding between various hooks?
 **No**, each hook has its own set of unique names, it means that you can have "some_name" in both "render" and "tick" hooks and they wont override.
+
+# Exercise!
+If you want to check your understanding of hooks you can do this simple task:
+
+Create script that prints a message on your chat when user sits in vehicle, but only first 5 times, after that remove hook.
