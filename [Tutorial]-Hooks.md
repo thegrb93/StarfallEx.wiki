@@ -8,7 +8,7 @@ Example:
 
 print("Hello world!")
 ```
-"Hello world" will be printed only once unless we reload the chip. 
+`Hello world` will be printed only once unless we reload the chip. 
 
 Unlike E2 we dont execute whole code each tick or when input changes.
 That's because...
@@ -17,7 +17,7 @@ That's because...
 Hooks are **events**, it means that starfall will execute function you provided with some arguments depending on which hook you choosen.
 
 
-Let's say we want to print a message when user uses(By defualt by pressing E on it) starfall chip.
+Let's say we want to print a message when user uses (By default by pressing E on it) Starfall chip.
 ```lua
 --@name DTut: Hooks
 --@server
