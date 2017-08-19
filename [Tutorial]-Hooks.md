@@ -12,7 +12,7 @@ print("Hello world!")
 
 Unlike E2 we dont execute whole code each tick or when input changes.
 That's because...
-# What are hoooks?
+# What are hooks?
 
 Hooks are **events**, it means that starfall will execute function you provided with some arguments depending on which hook you choosen.
 
