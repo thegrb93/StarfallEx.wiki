@@ -36,7 +36,7 @@ Result would be similar to:
 
 # So how do I use them exacly?
 
-It's really simple, all you have to know is hook name and some unique name of your choice(its used later if you want to remove said hook).
+It's really simple, all you have to know is hook name and some unique name of your choice (it's used later if you want to remove said hook).
 
 You can get hook name in **SF Helper**:
 ![](http://i.imgur.com/UR6Rq1m.png)
@@ -66,14 +66,14 @@ It's all matter of your preferences and/or needs.
 # What if I dont want to execute hook anymore?
 That's what unique id was for! You can remove hook by passing **hook name** and **unique id** to hook.remove function.
 ```lua
-hook.remove("PlayerNoClip","some_unique_name")
+hook.remove("PlayerNoClip", "some_unique_name")
 ```
 # Calling hook
 
 You can even create a hook(or call standard one) yourself!
 All you have to do is executing:
 ```lua
-hook.run("name",...)
+hook.run("name", ...)
 ```
 "..." are your arguments passed to hooked functions.
 
@@ -99,7 +99,7 @@ hook.add("renderoffscreen","some_unique_name",function()
     hook.remove("renderoffscreen","some_unique_name")
 end)
 ```
-It's quite usefull, more on that in rendering tutorial.
+It's quite useful, more on that in rendering tutorial.
 
 ### Are unique names colliding between various hooks?
 **No**, each hook has its own set of unique names, it means that you can have "some_name" in both "render" and "tick" hooks and they wont override.
