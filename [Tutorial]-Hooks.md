@@ -90,4 +90,4 @@ It's quite usefull, more on that in rendering tutorial.
 # Exercise!
 If you want to check your understanding of hooks you can do this simple task:
 
-Create script that prints a message on your chat when user sits in vehicle, but only first 5 times, after that remove hook.
+Create script that prints a message on your chat when user player enters a vehicle, but only first 5 times, after that remove hook.
