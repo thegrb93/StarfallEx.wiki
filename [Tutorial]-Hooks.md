@@ -107,4 +107,4 @@ It's quite useful, more on that in rendering tutorial.
 # Exercise!
 If you want to check your understanding of hooks you can do this simple task:
 
-Create a script that prints a message on your chat when user player enters a vehicle, but only first 5 times, after that remove hook.
+Create a script that prints a message on your chat when user player enters a vehicle, but only first 5 times, after that remove hook. ([Solution](https://github.com/thegrb93/StarfallEx/wiki/Hook-Tutorial-Solution))
