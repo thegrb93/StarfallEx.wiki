@@ -17,20 +17,20 @@ That's because...
 Hooks are **events**, it means that starfall will execute function you provided with some arguments depending on which hook you choosen.
 
 
-Let's say we want to print a message when user uses (By default by pressing E on it) Starfall chip.
+Let's say we want to print a message when an user uses (By default by pressing E on it) Starfall chip.
 ```lua
 --@name DTut: Hooks
 --@server
 
-hook.add("PlayerNoClip","some_unique_name",function(user, state)
+hook.add("PlayerNoClip", "some_unique_name", function(user, state)
     if state then
-        print("Oh wee! "..user:getName().." is using noclip!")
+        print("Oh wee! " .. user:getName() .. " is using noclip!")
     else
-        print(user:getName().." isn't using noclip anymore")
+        print(user:getName() .. " isn't using noclip anymore")
     end
 end)
 ```
-Result would be similar to:
+The result would be similar to:
 
 ![](http://i.imgur.com/cTz6bBn.png)
 
@@ -52,25 +52,25 @@ Example using non-anonymous function:
 --@server
 function announceNoclip(user, state)
     if state then
-        print("Oh wee! "..user:getName().." is using noclip!")
+        print("Oh wee! " .. user:getName() .. " is using noclip!")
     else
-        print(user:getName().." isn't using noclip anymore")
+        print(user:getName() .. " isn't using noclip anymore")
     end
 end
 
-hook.add("PlayerNoClip","some_unique_name", announceNoclip)
+hook.add("PlayerNoClip", "some_unique_name", announceNoclip)
 ```
 
 It's all matter of your preferences and/or needs.
 
 # What if I dont want to execute hook anymore?
-That's what unique id was for! You can remove hook by passing **hook name** and **unique id** to hook.remove function.
+That's what unique id was for! You can remove hook by passing **hook name** and **unique id** to `hook.remove` function.
 ```lua
 hook.remove("PlayerNoClip", "some_unique_name")
 ```
 # Calling hook
 
-You can even create a hook(or call standard one) yourself!
+You can even create a hook (or call any standard one) yourself!
 All you have to do is executing:
 ```lua
 hook.run("name", ...)
@@ -79,32 +79,32 @@ hook.run("name", ...)
 
 Example:
 ```lua
-hook.add("myveryownhook","some_unique_name",function(texttoprint)
-    print(texttoprint)
+hook.add("myveryownhook", "some_unique_name", function(text)
+    print(text)
 end)
 
-hook.run("myveryownhook","hello")
+hook.run("myveryownhook", "hello")
 ```
-Code above will simply print "hello" to chat.
-#Some common questions:
+Code above will simply print `hello` to chat.
+# Some common questions:
 
 ### What happens when I add hook twice using same unique id?
-When you add another hook under same uniqueid it will override first one, meaning only second one will execute. 
+When you add another hook under the same uniqueid it will override first one, meaning only second one will execute. 
 
 ### Can I execute hook only once?
 Yes, you have to remove it inside it's own function, it would look like:
 ```lua
-hook.add("renderoffscreen","some_unique_name",function()
+hook.add("renderoffscreen", "some_unique_name", function()
     print("Oh wee, I am in render frame!")
-    hook.remove("renderoffscreen","some_unique_name")
+    hook.remove("renderoffscreen", "some_unique_name")
 end)
 ```
 It's quite useful, more on that in rendering tutorial.
 
 ### Are unique names colliding between various hooks?
-**No**, each hook has its own set of unique names, it means that you can have "some_name" in both "render" and "tick" hooks and they wont override.
+**No**, each hook has its own set of unique names, it means that you can have `some_name` in both `render` and `tick` hooks and they wont override.
 
 # Exercise!
 If you want to check your understanding of hooks you can do this simple task:
 
-Create script that prints a message on your chat when user player enters a vehicle, but only first 5 times, after that remove hook.
+Create a script that prints a message on your chat when user player enters a vehicle, but only first 5 times, after that remove hook.
