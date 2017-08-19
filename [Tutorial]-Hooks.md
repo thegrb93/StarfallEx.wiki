@@ -68,7 +68,24 @@ That's what unique id was for! You can remove hook by passing **hook name** and 
 ```lua
 hook.remove("PlayerNoClip","some_unique_name")
 ```
+# Calling hook
 
+You can even create a hook(or call standard one) yourself!
+All you have to do is executing:
+```lua
+hook.run("name",...)
+```
+"..." are your arguments passed to hooked functions.
+
+Example:
+```lua
+hook.add("myveryownhook","some_unique_name",function(texttoprint)
+    print(texttoprint)
+end)
+
+hook.run("myveryownhook","hello")
+```
+Code above will simply print "hello" to chat.
 #Some common questions:
 
 ### What happens when I add hook twice using same unique id?
