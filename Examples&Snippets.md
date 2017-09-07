@@ -187,5 +187,25 @@ hook.add("render","",function()
     end
 end)
 ```
+### Basic chat command, prints whatever you type after !i
+```lua
+--@name basic commands
+--@author Wizard Lizard
+--@server
 
+local Arg = {} 
+    
+hook.add("PlayerSay", "test", function(ply, text) 
+
+    Arg = string.explode(" ", text)  
+
+    if tostring(Arg[1]) == "!i" and ply == owner() then   
+        print( tostring(Arg[2]) )            
+        return ""  
+      
+    end
+    
+end)
+```
+ 
 TODO: Screenshots and code commenting.
