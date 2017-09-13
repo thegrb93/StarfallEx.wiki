@@ -34,7 +34,7 @@ The result would be similar to:
 
 ![](http://i.imgur.com/cTz6bBn.png)
 
-# So how do I use them exacly?
+# So how do I use them exactly?
 
 It's really simple, all you have to know is hook name and some unique name of your choice (it's used later if you want to remove said hook).
 
