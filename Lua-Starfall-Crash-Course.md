@@ -1,3 +1,5 @@
+# This is a lua tutorial for those with E2 or other programming experience
+
 ```lua
 -----------------------------------
 --Part 1: Global/Local Variables --
