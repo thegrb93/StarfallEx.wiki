@@ -176,7 +176,7 @@ print(Boolean or not Boolean)
 print(Number == 100+8 or String == "hi")
 
 -- The order of operators follows a specific order, or left to right for same operators
-https://www.lua.org/pil/3.5.html
+-- https://www.lua.org/pil/3.5.html
 
 
 ------------------------------
