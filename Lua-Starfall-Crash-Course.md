@@ -364,7 +364,7 @@ end
 
 local Balls = {Ball:new(), Ball:new(), Ball:new(), Ball:new()}
 for _, v in ipairs(Balls) do
-	Ball:think()
+	v:think()
 end
 -- This simple example shows creating 4 ball objects and running their 'think' functions. Each ball table contains its own data and 'self' refers to the ball that the function was called with.
 
