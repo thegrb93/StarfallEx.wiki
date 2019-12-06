@@ -17,8 +17,8 @@ local x = 2
 
 print(x)
 print(_G.x)
--- You can still access the global by using G_.x
--- G_ is a 'table', you'll learn those in Part 6
+-- You can still access the global by using _G.x
+-- _G is a 'table', you'll learn those in Part 6
 
 _G.x = 10
 x = 4
