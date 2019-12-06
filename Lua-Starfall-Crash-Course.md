@@ -212,7 +212,9 @@ function Function(x, y)
 	return x+1, x+2, #y
 end
 local a, b, c = Function(100, "hello")
--- Any type of data can be given to and received from functions; here we give it a number and string, and get three numbers back.
+-- Any type of data can be given to and received from functions
+-- Here we give it a number and string, and get three numbers back.
+-- The x, y are function 'arguments' and act as new locals
 
 function Function()
 	local x = 0
