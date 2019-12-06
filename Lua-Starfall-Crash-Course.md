@@ -175,7 +175,7 @@ print(Boolean or not Boolean)
 -- Operators can be combined to form more complex expressions
 print(Number == 100+8 or String == "hi")
 
--- The order of operators follows a specific order, or left to right for same operators
+-- The order of operators follows a specific order, or left to right for same operators, except '..' and '^' go right to left.
 -- https://www.lua.org/pil/3.5.html
 
 
