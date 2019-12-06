@@ -255,6 +255,12 @@ Table[2]()
 Table[3] = Table[3] + 1
 -- We can assign new values into the table as well
 
+Table = {1, 2, 3}
+local Table2 = Table
+Table2[2] = 5
+print(Table[2]) -- 5
+-- Tables are 'mutable'. This means when you assign a table to a new variable, indexing that variable will access the original's data
+
 for i=1, #Table do
 	print(type(Table[i]))
 end
@@ -276,12 +282,6 @@ Table = {a = 5, [1.567] = 6, [true] = 7, ["hello_world"] = 8}
 
 print(Table.a, Table["a"])
 -- Indexing or assigning string keys to the hashmap doesn't need the " quotes unless illegal characters, like _ / - etc. are used.
-
-Table = {1, 2, 3}
-local Table2 = Table
-Table2[2] = 5
-print(Table[2])
--- Tables are 'mutable'. This means when you assign a table to a new variable, indexing that variable will access the original's data
 
 for k, v in pairs(Table) do
 	print(k, v)
