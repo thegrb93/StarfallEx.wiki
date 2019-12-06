@@ -6,8 +6,6 @@
 -----------------------------------
 
 
-
-
 x = 5
 -- variable 'x' now contains the number 5 and is 'global' so it can be accessed from anywhere else in the lua program and it will stay forever or until set to 'nil'
 
@@ -42,8 +40,6 @@ print(math.sqrt(5))
 ------------------------------
 --   Part 2: Locals' Scope  --
 ------------------------------
-
-
 
 
 local x = 5
@@ -106,12 +102,9 @@ until x==7
 
 
 
-
 ------------------------------
 --   Part 3:  Basic Types   --
 ------------------------------
-
-
 
 
 local String = "hello"
@@ -142,12 +135,9 @@ print(type(Table))
 
 -- Table: tables can store anything and can be indexed with anything; they are what makes lua so powerful. The 'table' library has some useful functions for them
 
-
-
 ------------------------------
 --   Part 4:   Operators    --
 ------------------------------
-
 
 
 print(String .. " this is a string")
@@ -186,14 +176,12 @@ print(Boolean or not Boolean)
 print(Number == 100+8 or String == "hi")
 
 -- The order of operators follows a specific order, or left to right for same operators
-
+https://www.lua.org/pil/3.5.html
 
 
 ------------------------------
 --   Part 5:   Functions    --
 ------------------------------
-
-
 
 
 -- All lua code is contained inside of functions. You can create and execute them at will
@@ -250,8 +238,6 @@ Function(function() return true end)
 ------------------------------
 --    Part 6:   Tables      --
 ------------------------------
-
-
 
 
 -- Tables can store anything
