@@ -1,6 +1,9 @@
 # This is a lua tutorial for those with E2 or other programming experience
 
 ```lua
+--@server
+-- This means code will only run on the server. shared means code will run on clients and the server. client will just be ran on the client
+
 -----------------------------------
 --Part 1: Global/Local Variables --
 -----------------------------------
@@ -93,7 +96,7 @@ local myFunction = function() if x == 6 then return nil else return true end end
 for k in myFunction do
 	x = 6
 end
--- This is a 'for in loop'. It will continue calling 'func' and executing code inside until func returns 'nil'
+-- This is a 'for in loop'. It will keep calling 'func' and executing code inside until func returns 'nil'
 
 repeat
 	x = 7
@@ -341,17 +344,17 @@ print(table.concat(fibbinaci, " "))
 
 
 -- Sometimes a table will have accessible functions and also contain data
-Angle = {pitch = 50, yaw = 10, roll = 0}
-function Angle.Add(ang1, ang2)
+MyAngle = {pitch = 50, yaw = 10, roll = 0}
+function MyAngle.Add(ang1, ang2)
 	return {pitch = ang1.pitch + ang2.pitch, yaw = ang1.yaw + ang2.yaw, roll = ang1.roll + ang2.roll}
 end
-Angle2 = Angle.Add(Angle, Angle)
+Angle2 = MyAngle.Add(MyAngle, MyAngle)
 
 -- Another way to write it is:
-function Angle:Add(ang2)
+function MyAngle:Add(ang2)
 	return {pitch = self.pitch + ang2.pitch, yaw = self.yaw + ang2.yaw, roll = self.roll + ang2.roll}
 end
-Angle2 = Angle:Add(Angle)
+Angle2 = MyAngle:Add(Angle2)
 -- This shortcut is commonly used for object oriented programming
 -- Table.Function(Table, ...) is replaced by Table:Function(...)
 -- 'self' is the table that the function was called with.
@@ -381,9 +384,6 @@ end
 --    Part 7:   Starfall    --
 ------------------------------
 
--- This means code will only run on the server. --@shared means code will run on clients and the server. --@client will just be ran on the client
---@server
-
 -- The Starfall script is only ran once when the chip initializes. 'Hooks' are used to run code when events happen.
 hook.add("think","mythinkhook",function() print("hello") end)
 -- Here we give a function that prints "hello" to the "think" hook which will call the function each game tick. We named the hook "mythinkhook" and that can be used later with hook.remove() to remove the hook.
@@ -397,8 +397,7 @@ hook.add("input","",function(key,value)
 	end
 end)
 
-local myhologram = hologram.create(chip():getPos(), Angle(), "models/error.mdl")
+local myhologram = holograms.create(chip():getPos(), Angle(), "models/error.mdl")
 myhologram:remove()
-
 
 ```
