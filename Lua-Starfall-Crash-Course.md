@@ -305,7 +305,7 @@ end
 
 function table.count(tbl)
 	local count = 0
-	for k, v in pairs(Table) do
+	for k, v in pairs(tbl) do
 		count = count + 1
 	end
 	return count
