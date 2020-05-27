@@ -356,7 +356,7 @@ function MyAngle:Add(ang2)
 end
 Angle2 = MyAngle:Add(Angle2)
 -- This shortcut is commonly used for object oriented programming
--- Table.Function(Table, ...) is replaced by Table:Function(...)
+-- Table.Function(self, ...) is replaced by Table:Function(...)
 -- 'self' is the table that the function was called with.
 
 Ball = class("Ball")
