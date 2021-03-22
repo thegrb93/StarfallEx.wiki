@@ -1,4 +1,4 @@
-# This is a lua tutorial for those with E2 or other programming experience
+# This is a Lua tutorial for those with E2 or other programming experience
 
 ```lua
 --@server
@@ -10,7 +10,7 @@
 
 
 x = 5
--- variable 'x' now contains the number 5 and is 'global' so it can be accessed from anywhere else in the lua program and it will stay forever or until set to 'nil'
+-- variable 'x' now contains the number 5 and is 'global' so it can be accessed from anywhere else in the Lua program and it will stay forever or until set to 'nil'
 
 print(x)
 -- This will show the value of x in your chat
@@ -124,7 +124,7 @@ print(type(Nil))
 print(type(Boolean))
 print(type(Table))
 
--- Each lua type has its own abilities
+-- Each Lua type has its own abilities
 
 -- String: string stores raw data and the 'string' library contains functions to manipulate and find data within them
 
@@ -136,7 +136,7 @@ print(type(Table))
 
 -- Boolean: booleans are like numbers but can only be 'true' or 'false'
 
--- Table: tables can store anything and can be indexed with anything; they are what makes lua so powerful. The 'table' library has some useful functions for them
+-- Table: tables can store anything and can be indexed with anything; they are what makes Lua so powerful. The 'table' library has some useful functions for them
 
 ------------------------------
 --   Part 4:   Operators    --
@@ -187,7 +187,7 @@ print(Number == 100+8 or String == "hi")
 ------------------------------
 
 
--- All lua code is contained inside of functions. You can create and execute them at will
+-- All Lua code is contained inside of functions. You can create and execute them at will
 
 local Function = function() print("hey") end
 -- Here we store a function that prints 'hey' into the Function variable
