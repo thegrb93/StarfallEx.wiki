@@ -39,7 +39,7 @@ The result would be similar to:
 It's really simple, all you have to know is hook name and some unique name of your choice (it's used later if you want to remove said hook).
 
 You can get hook name in **SF Helper**:
-![](http://i.imgur.com/UR6Rq1m.png)
+![](https://i.imgur.com/2CVytJN.png)
 
 Now when you know the name of the hook, all you have to do is executing this function:
 ``hook.add(hook_name,unique_id, func)``
