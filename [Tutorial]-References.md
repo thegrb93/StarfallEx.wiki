@@ -2,9 +2,8 @@ If you are new to Lua you may be confused with how some variables behave in star
 
 Don't worry, I'll try to explain it in simple words :)
 
-``
-Disclaimer:
-I am not explaining how it works because its bit more complicated in lua, stuff I'll write there may be technically incorrect, but that's not the point - if you want technical explanation go to LUA reference``
+_Disclaimer:
+I am not explaining how it works because its bit more complicated in lua, stuff I'll write there may be technically incorrect, but that's not the point - if you want technical explanation go to the [Lua reference](https://www.lua.org/manual/5.1)_
 
 # What is referenced type? What's difference?
 Usually when you assign something to variable it's being copied(For example in E2), that's not true in starfall for a lot of types.
