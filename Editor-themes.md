@@ -4,7 +4,7 @@
 # How to import a theme
 If you want to copy theme from your current editor(It has to support TextMate) then just find your .tmTheme file, open it and then copy contents.
 
-If you want to find themes compatible with TextMate, just google it or use <http://colorsublime.com/>
+If you want to find themes compatible with TextMate, just google it or use <https://colorsublime.github.io/>
 
 When you have contents of file or URL to theme, you can enter editor settings(cog icon in upper right corner), proceed to "Themes" tab and press "Add".
 
